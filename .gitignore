@@ -1,0 +1,6 @@
+# tundranode local ignores (59d8e2)
+node_modules/
+dist/
+*.tsbuildinfo
+.env.local
+coverage/
